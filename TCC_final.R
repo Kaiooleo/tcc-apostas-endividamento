@@ -1,6 +1,6 @@
 # ==============================================================================
 # TCC — Os impactos da expansão das apostas esportivas no endividamento e
-#       no consumo das famílias no Brasil
+#       no consumo das famílias no Brasil (2020–2026)
 # Autor: Kaio Leonardo Teixeira de Carvalho — Ciências Econômicas / UCB
 #
 # Script único que reproduz todos os resultados do texto.
