@@ -1,6 +1,6 @@
 # Apostas esportivas, endividamento e consumo das famílias no Brasil
 
-Código e dados do Trabalho de Conclusão de Curso "Os impactos da expansão das apostas esportivas no endividamento e no consumo das famílias no Brasil", de Kaio Leonardo Teixeira de Carvalho (Ciências Econômicas, Universidade Católica de Brasília, 2026).
+Código e dados do Trabalho de Conclusão de Curso "Os impactos da expansão das apostas esportivas no endividamento e no consumo das famílias no Brasil (2020–2026)", de Kaio Leonardo Teixeira de Carvalho (Ciências Econômicas, Universidade Católica de Brasília, 2026).
 
 ## Conteúdo
 
